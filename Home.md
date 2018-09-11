@@ -9,4 +9,27 @@
        filename.tbz    becomes   filename.tar 
        anyothername    becomes   anyothername.out
 
+## Output Explanation: 
+### Here assign.txt is compressed using bzip2 and we are using bunzip2 for decompressing.
+## Output:
+![](https://github.com/Aashay256/Unix-and-Shell-Programming-16CS33/blob/master/Assignment1.PNG)
+
+## Command Attribute: -c
+## Description:
+### Compress or decompress to standard output.
+## Output Explanation:
+### Here content of assign.txt.bz2 is seen even after it being compressed. It does not get decompressed.
+## Output: 
+![](https://github.com/Aashay256/Unix-and-Shell-Programming-16CS33/blob/master/Assignment2.PNG)
+
+## Command Attribute: -d
+## Description:
+### Force decompression. bzip2, bunzip2 and bzcat are really the same program, and the decision about what actions to take is done on the basis of which name is used. This flag overrides that mechanism, and forces bzip2 to decompress.
+## Output Explanation: 
+### Here assign.txt is decompressed forcefully.
+## Output:
+![](https://github.com/Aashay256/Unix-and-Shell-Programming-16CS33/blob/master/Assignment3.PNG)
+
+
+
 

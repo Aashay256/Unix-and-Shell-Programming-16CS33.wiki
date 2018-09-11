@@ -1,5 +1,4 @@
-Welcome to the Unix-and-Shell-Programming-16CS33 
-## USN :- 2GI17CS001
+### USN :- 2GI17CS001
 
 ## Command Name: bunzip2
 ## Description: 
